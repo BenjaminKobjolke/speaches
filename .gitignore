@@ -177,5 +177,13 @@ Thumbs.db
 .DS_Store
 
 scratchpad.md
-.claude/commands
+.claude/
 *.rttm
+claude-plans
+tmp/commit_msg.tmp
+
+# AI agent working files
+/PLAN_*.md
+PLAN.md
+HANDOFF.md
+/tickets/
